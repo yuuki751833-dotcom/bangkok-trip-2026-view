@@ -169,6 +169,10 @@
     .tag.fixed { color: var(--red); background: var(--red-soft); }
     .tag.estimate { color: var(--amber); background: var(--amber-soft); }
     .tag.transit { color: var(--blue); background: var(--blue-soft); }
+    .ideas { margin: 8px 0 0; padding: 8px 12px 8px 26px; border-radius: 10px; background: var(--green-soft); font-size: .8rem; line-height: 1.55; }
+    .ideas::before { content: "過ごし方の候補"; display: block; margin-left: -14px; margin-bottom: 2px; color: var(--green); font-weight: 700; font-size: .72rem; }
+    .ideas li { margin: 2px 0; }
+    .ideas b { color: var(--green); }
 
     .callout { margin-top: 28px; padding: 22px 24px; border-left: 5px solid var(--amber); border-radius: 8px 18px 18px 8px; background: var(--amber-soft); }
     .callout h2 { margin: 0 0 6px; font-size: 1rem; }
@@ -338,16 +342,16 @@
           <div class="event flight"><div class="time">01:10</div><div class="rail"><span class="node"></span></div><div><h2>東京発組：ドンムアン空港 T1 到着 <span class="tag fixed">確定</span></h2><p>深夜到着。セブ経由組との合流時刻は今後調整。</p></div></div>
           <div class="event uncertain"><div class="time">到着後</div><div class="rail"><span class="node"></span></div><div><h2>入国審査・荷物受取・市内移動 <span class="tag estimate">未確定</span></h2><p>所要時間は混雑、手荷物、宿泊先の場所で変わります。</p></div></div>
           <div class="event stay"><div class="time">深夜</div><div class="rail"><span class="node"></span></div><div><h2>Airbnbへレイトチェックイン <span class="tag fixed">宿泊先確定</span></h2><p>「Spacious | 50m to Sky train | Chatuchak」。12月26日14:00から予約済みのため、到着後にそのまま入室します。</p></div></div>
-          <div class="event free"><div class="time">起床後</div><div class="rail"><span class="node"></span></div><div><h2>自由時間の候補 <span class="tag free">使えそう</span></h2><p>到着後に睡眠を取るため、実際の開始時刻は宿泊先と起床時間が決まり次第調整します。</p></div></div>
+          <div class="event free"><div class="time">起床後</div><div class="rail"><span class="node"></span></div><div><h2>自由時間の候補 <span class="tag free">使えそう</span></h2><p>到着後に睡眠を取るため、実際の開始時刻は宿泊先と起床時間が決まり次第調整します。</p><ul class="ideas"><li><b>昼〜夕方</b>：チャトゥチャック・ウィークエンドマーケット（土日のみ・〜18時頃）。MRTカムペーンペット駅すぐ、バーンプラットから約15分。広いので集合場所と時間を決めてから散策</li><li><b>夜</b>：MRTワット・マンコン駅からヤワラート（中華街）で屋台の食べ歩き（18時以降が本番）</li><li><b>別案</b>：ワット・ポー → 渡し船でワット・アルン（MRTサナームチャイ駅、どちらも18時頃まで）。寝不足の日なので市場か寺院のどちらか一つに</li></ul></div></div>
         </div>
       </article>
 
       <article class="day-card">
         <div class="date-panel"><span class="month">DECEMBER</span><strong class="date">28</strong><span class="day">月曜日</span><span class="place">🇹🇭 アユタヤ</span></div>
         <div class="schedule">
-          <div class="event uncertain"><div class="time">朝</div><div class="rail"><span class="node"></span></div><div><h2>バンコクからアユタヤへ <span class="tag estimate">時刻未定</span></h2><p>交通手段と出発時刻は今後決定。</p></div></div>
+          <div class="event uncertain"><div class="time">朝</div><div class="rail"><span class="node"></span></div><div><h2>バンコクからアユタヤへ <span class="tag estimate">時刻未定</span></h2><p>交通手段と出発時刻は今後決定。</p><ul class="ideas"><li>列車：近くのMRTバンスー駅（クルンテープ・アピワット中央駅）から約1時間半</li><li>バン貸切：7人で割り勘なら、遺跡めぐりまで1日任せられる</li></ul></div></div>
           <div class="event free"><div class="time">日中</div><div class="rail"><span class="node"></span></div><div><h2>アユタヤ遺跡観光 <span class="tag free">1日プラン</span></h2><p>この日はアユタヤ観光を中心に使う予定です。</p></div></div>
-          <div class="event uncertain"><div class="time">夕方〜夜</div><div class="rail"><span class="node"></span></div><div><h2>バンコクへ戻る <span class="tag estimate">時刻未定</span></h2><p>観光後にAirbnbへ戻り、バンコクで宿泊。</p></div></div>
+          <div class="event uncertain"><div class="time">夕方〜夜</div><div class="rail"><span class="node"></span></div><div><h2>バンコクへ戻る <span class="tag estimate">時刻未定</span></h2><p>観光後にAirbnbへ戻り、バンコクで宿泊。</p><ul class="ideas"><li>遺跡歩きで疲れているはずなので、宿の近くでタイマッサージと夕食</li></ul></div></div>
         </div>
       </article>
 
@@ -358,17 +362,17 @@
           <div class="event uncertain"><div class="time">12:00</div><div class="rail"><span class="node"></span></div><div><h2>タクシーでパタヤへ出発 <span class="tag fixed">確定</span></h2><p>Airbnbまで迎えに来る予定です。</p></div></div>
           <div class="event uncertain"><div class="time">13:30</div><div class="rail"><span class="node"></span></div><div><h2>Nonze Hostelに到着 <span class="tag fixed">確定</span></h2><p>予定所要時間は1時間30分。チェックイン開始まで30分あります。</p></div></div>
           <div class="event stay"><div class="time">14:00〜</div><div class="rail"><span class="node"></span></div><div><h2>ノンゼホステルにチェックイン可能 <span class="tag fixed">確定</span></h2><p>14:00以降にチェックインし、パタヤで宿泊します。</p></div></div>
-          <div class="event free"><div class="time">その後</div><div class="rail"><span class="node"></span></div><div><h2>パタヤで過ごす <span class="tag free">自由時間</span></h2><p>観光内容は今後追加。</p></div></div>
+          <div class="event free"><div class="time">その後</div><div class="rail"><span class="node"></span></div><div><h2>パタヤで過ごす <span class="tag free">自由時間</span></h2><p>観光内容は今後追加。</p><ul class="ideas"><li><b>15〜17時</b>：サンクチュアリ・オブ・トゥルース（全部木造の巨大寺院・18時頃まで）</li><li><b>夕方</b>：プラタムナックの丘（パタヤ・ビューポイント）で夕日</li><li><b>夜</b>：ウォーキングストリート、またはビーチ沿いで海鮮の夕食</li></ul></div></div>
         </div>
       </article>
 
       <article class="day-card">
         <div class="date-panel"><span class="month">DECEMBER</span><strong class="date">30</strong><span class="day">水曜日</span><span class="place">🇹🇭 → 🇻🇳</span></div>
         <div class="schedule">
-          <div class="event free"><div class="time">午前</div><div class="rail"><span class="node"></span></div><div><h2>パタヤで自由時間 <span class="tag free">〜12:00</span></h2><p>チェックアウト準備を含め、正午までホステルを利用できます。</p></div></div>
+          <div class="event free"><div class="time">午前</div><div class="rail"><span class="node"></span></div><div><h2>パタヤで自由時間 <span class="tag free">〜12:00</span></h2><p>チェックアウト準備を含め、正午までホステルを利用できます。</p><ul class="ideas"><li>ビーチでのんびり、カフェで朝ごはん、ターミナル21パタヤでお土産</li><li>ラーン島は船の往復で13:30のタクシーに間に合わないおそれがあるので見送り</li></ul></div></div>
           <div class="event stay"><div class="time">12:00</div><div class="rail"><span class="node"></span></div><div><h2>ノンゼホステルをチェックアウト <span class="tag fixed">期限</span></h2><p>13:30のタクシー出発まで1時間30分。荷物預かりが可能かホステルへ確認。</p></div></div>
           <div class="event uncertain"><div class="time">13:30</div><div class="rail"><span class="node"></span></div><div><h2>ノンゼホステルからタクシーで出発 <span class="tag fixed">確定</span></h2><p>バンコク市内には戻らず、スワンナプーム国際空港へ直行します。</p></div></div>
-          <div class="event uncertain"><div class="time">14:45</div><div class="rail"><span class="node"></span></div><div><h2>スワンナプーム国際空港に到着 <span class="tag fixed">確定</span></h2><p>予定所要時間は1時間15分。18:35の出発まで3時間50分あります。</p></div></div>
+          <div class="event uncertain"><div class="time">14:45</div><div class="rail"><span class="node"></span></div><div><h2>スワンナプーム国際空港に到着 <span class="tag fixed">確定</span></h2><p>予定所要時間は1時間15分。18:35の出発まで3時間50分あります。</p><ul class="ideas"><li>チェックイン・出国審査を済ませてから、出国後の食事エリアで最後のタイ料理</li></ul></div></div>
           <div class="event flight"><div class="time">18:35</div><div class="rail"><span class="node"></span></div><div><h2>スワンナプーム空港 出発 <span class="tag fixed">確定</span></h2><p>ハノイへ。</p></div></div>
           <div class="event transit"><div class="time">20:25</div><div class="rail"><span class="node"></span></div><div><h2>ノイバイ国際空港 到着 <span class="tag transit">乗継 11時間55分</span></h2><p>翌朝の出発までトランジット。入国可否や荷物の扱いは予約条件の確認が必要です。</p></div></div>
         </div>
